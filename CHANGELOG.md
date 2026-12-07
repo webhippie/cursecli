@@ -1,5 +1,30 @@
 # Changelog
 
+## [2.10.0](https://github.com/webhippie/cursecli/compare/v2.9.0...v2.10.0) (2026-12-07)
+
+* automated release update [skip ci] ([5430d06](https://github.com/webhippie/cursecli/commit/5430d0671e4d4c610e4d471ebfb88bd9b0e69489))
+* automated release update [skip ci] ([3996cfc](https://github.com/webhippie/cursecli/commit/3996cfc9b5062369ea2c3167cb55b9e128de155b))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([#325](https://github.com/webhippie/cursecli/issues/325)) ([5c698aa](https://github.com/webhippie/cursecli/commit/5c698aafc5f10de1f9b80b605898f86ead41bf80))
+
+### Dependencies
+
+* **minor:** update alpine docker tag to v3.25 ([3f19aee](https://github.com/webhippie/cursecli/commit/3f19aee2688da1608450310bc1ae6a31aadcc723))
+* **mise:** update dependency cosign to v3.1.5 ([#316](https://github.com/webhippie/cursecli/issues/316)) ([043d1e9](https://github.com/webhippie/cursecli/commit/043d1e9dff844ef46969e3789497c2285efb12e6))
+* **mise:** update dependency cosign to v3.1.6 ([#317](https://github.com/webhippie/cursecli/issues/317)) ([1a1d6ef](https://github.com/webhippie/cursecli/commit/1a1d6efedd5b30f26141c964e7287259c2eeb121))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.0 ([#319](https://github.com/webhippie/cursecli/issues/319)) ([8117f4c](https://github.com/webhippie/cursecli/commit/8117f4cfacb4c57b1dabc681f6588ea0678e8fc3))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.2 ([#326](https://github.com/webhippie/cursecli/issues/326)) ([712f835](https://github.com/webhippie/cursecli/commit/712f8350a7008faf48ff8d63266acf491e5d25c5))
+* **mise:** update dependency goreleaser to v2.20.4 ([#323](https://github.com/webhippie/cursecli/issues/323)) ([16f82da](https://github.com/webhippie/cursecli/commit/16f82da5dc093d268961ac753b5b87fac66b8344))
+* **mise:** update dependency goreleaser to v2.20.5 ([#328](https://github.com/webhippie/cursecli/issues/328)) ([fbfac91](https://github.com/webhippie/cursecli/commit/fbfac912e75b8ff995ce332f0455f1f0dbdec736))
+* **mise:** update dependency hugo to v0.171.0 ([#320](https://github.com/webhippie/cursecli/issues/320)) ([77a6c92](https://github.com/webhippie/cursecli/commit/77a6c92ec9e2f8e9fbe168d75496a50a6db2b93a))
+* **mise:** update dependency hugo to v0.171.1 ([#327](https://github.com/webhippie/cursecli/issues/327)) ([568adb2](https://github.com/webhippie/cursecli/commit/568adb2781db310a970a8f4748e7358f25d99644))
+* **mise:** update dependency prek to v0.5.12 ([#318](https://github.com/webhippie/cursecli/issues/318)) ([6399ee7](https://github.com/webhippie/cursecli/commit/6399ee784902ba9a686d4b36e6ab36754ae6ea9a))
+* **mise:** update dependency prek to v0.6.0 ([#321](https://github.com/webhippie/cursecli/issues/321)) ([3a35976](https://github.com/webhippie/cursecli/commit/3a35976502382fdbf6614b298a506214be6a89af))
+* **mise:** update dependency prek to v0.6.1 ([#329](https://github.com/webhippie/cursecli/issues/329)) ([5327ea4](https://github.com/webhippie/cursecli/commit/5327ea42ad676671fe74c8ba0cefa432b43750b6))
+* **mise:** update dependency task to v3.55.0 ([#322](https://github.com/webhippie/cursecli/issues/322)) ([637a7e2](https://github.com/webhippie/cursecli/commit/637a7e2ddac71d21180fe364856daea3b5fffbc8))
+
 ## [2.9.0](https://github.com/webhippie/cursecli/compare/v2.8.7...v2.9.0) (2026-11-23)
 
 * automated release update [skip ci] ([eb007a6](https://github.com/webhippie/cursecli/commit/eb007a600082498b1e5cb3b519a47559e634eaa4))
