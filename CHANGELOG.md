@@ -1,5 +1,28 @@
 # Changelog
 
+## [2.10.1](https://github.com/webhippie/cursecli/compare/v2.10.0...v2.10.1) (2026-12-15)
+
+* automated release update [skip ci] ([7e84ef0](https://github.com/webhippie/cursecli/commit/7e84ef088c869a9133cef70427f52e980475dd94))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#339](https://github.com/webhippie/cursecli/issues/339)) ([28b3248](https://github.com/webhippie/cursecli/commit/28b32485dbd45d1c61ae41a12bc2cee2c8adab32))
+* **deps:** update golang:1.27.5-alpine docker digest to 373193b ([#334](https://github.com/webhippie/cursecli/issues/334)) ([6af8c31](https://github.com/webhippie/cursecli/commit/6af8c313096b5f0e823c4b905d89e2ec7008ea0e))
+
+### Dependencies
+
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.3 ([#337](https://github.com/webhippie/cursecli/issues/337)) ([97a2e7c](https://github.com/webhippie/cursecli/commit/97a2e7c457bbaca099b5e6cffb9e334001feb49e))
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#335](https://github.com/webhippie/cursecli/issues/335)) ([fe524b3](https://github.com/webhippie/cursecli/commit/fe524b35474cd56b0d3286c14cb5125d6e0715c0))
+* **mise:** update dependency go to v1.27.5 ([#331](https://github.com/webhippie/cursecli/issues/331)) ([921d489](https://github.com/webhippie/cursecli/commit/921d4892c6dbbba92c56c0ddae5694de6fdb5602))
+* **mise:** update dependency golangci-lint to v2.16.0 ([#336](https://github.com/webhippie/cursecli/issues/336)) ([122eb13](https://github.com/webhippie/cursecli/commit/122eb1372c5dd1c9da5a65915a70499c8be6dc8b))
+* **mise:** update dependency goreleaser to v2.20.6 ([#338](https://github.com/webhippie/cursecli/issues/338)) ([8863021](https://github.com/webhippie/cursecli/commit/8863021d6876f6e7f127326b64bea6f4ceb0ecf3))
+* **mise:** update dependency hugo to v0.171.2 ([#330](https://github.com/webhippie/cursecli/issues/330)) ([bbf7970](https://github.com/webhippie/cursecli/commit/bbf7970bfb7ab9ed5a129079a17a36f23f00e86d))
+* **mise:** update dependency hugo to v0.172.0 ([#333](https://github.com/webhippie/cursecli/issues/333)) ([7011b01](https://github.com/webhippie/cursecli/commit/7011b011c478155319815173b5c8f453175f0793))
+* **mise:** update dependency hugo to v0.172.1 ([#340](https://github.com/webhippie/cursecli/issues/340)) ([4ecd06a](https://github.com/webhippie/cursecli/commit/4ecd06ab9dfb8824999ee4b97f0926889682851f))
+* **mise:** update dependency hugo to v0.172.2 ([#341](https://github.com/webhippie/cursecli/issues/341)) ([5329d4c](https://github.com/webhippie/cursecli/commit/5329d4cd2488195e56c978b6964e71c43dc84f74))
+* **mise:** update dependency hugo to v0.172.3 ([#342](https://github.com/webhippie/cursecli/issues/342)) ([0b8bef3](https://github.com/webhippie/cursecli/commit/0b8bef3cfd17df15f067ed2609a0226a033e99dd))
+* **patch:** update golang docker tag to v1.27.5 ([#332](https://github.com/webhippie/cursecli/issues/332)) ([7edadec](https://github.com/webhippie/cursecli/commit/7edadecd661daabafdecb1ea53405402c8842a3a))
+
 ## [2.10.0](https://github.com/webhippie/cursecli/compare/v2.9.0...v2.10.0) (2026-12-07)
 
 * automated release update [skip ci] ([5430d06](https://github.com/webhippie/cursecli/commit/5430d0671e4d4c610e4d471ebfb88bd9b0e69489))
