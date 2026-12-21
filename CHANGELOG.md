@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.10.2](https://github.com/webhippie/cursecli/compare/v2.10.1...v2.10.2) (2026-12-21)
+
+* automated release update [skip ci] ([fb51839](https://github.com/webhippie/cursecli/commit/fb5183933af5a71fff3da1057a5f375ca3c203bb))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#344](https://github.com/webhippie/cursecli/issues/344)) ([4a37862](https://github.com/webhippie/cursecli/commit/4a37862ccb0f4730b2b2724f6bf93ba524ad0d56))
+* **deps:** update docker digests ([#345](https://github.com/webhippie/cursecli/issues/345)) ([06ccf01](https://github.com/webhippie/cursecli/commit/06ccf01eac019b7ecfbfc1590436b91b8decc6b4))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#347](https://github.com/webhippie/cursecli/issues/347)) ([fea0b02](https://github.com/webhippie/cursecli/commit/fea0b02543de1e8042ac5e548dfb6e7106f3c2fb))
+
+### Dependencies
+
+* **mise:** update dependency cosign to v3.1.7 ([#348](https://github.com/webhippie/cursecli/issues/348)) ([21cd32f](https://github.com/webhippie/cursecli/commit/21cd32ff3b672adf3f85c5d6fe2874600165456e))
+* **mise:** update dependency github:sass/dart-sass to v2 ([#346](https://github.com/webhippie/cursecli/issues/346)) ([a2b652a](https://github.com/webhippie/cursecli/commit/a2b652a5db94b9928dc6dfc8e320ad7ef0ad811a))
+* **mise:** update dependency github:sass/dart-sass to v2.2.0 ([#350](https://github.com/webhippie/cursecli/issues/350)) ([e213545](https://github.com/webhippie/cursecli/commit/e213545ed585afdc6d06f5d540cfe288159e1565))
+* **mise:** update dependency hugo to v0.172.4 ([#349](https://github.com/webhippie/cursecli/issues/349)) ([14a6b88](https://github.com/webhippie/cursecli/commit/14a6b884822620cc7849ffbe4eb97feb7b32c92f))
+* **mise:** update dependency prek to v0.6.2 ([#351](https://github.com/webhippie/cursecli/issues/351)) ([704c501](https://github.com/webhippie/cursecli/commit/704c501507dcf83efe8727cd13be2ad03dc20960))
+
 ## [2.10.1](https://github.com/webhippie/cursecli/compare/v2.10.0...v2.10.1) (2026-12-15)
 
 * automated release update [skip ci] ([7e84ef0](https://github.com/webhippie/cursecli/commit/7e84ef088c869a9133cef70427f52e980475dd94))
